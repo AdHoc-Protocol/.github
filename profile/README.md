@@ -18,8 +18,6 @@ The organization also publishes other projects. Each repository is self-containe
 | Project | What it does |
 |:--|:--|
 | [AdHocRemoteDesk](https://github.com/AdHoc-Protocol/AdHocRemoteDesk) | See and control a Windows, Linux, Mac or Android device from a browser, also from a phone. The connection is end-to-end encrypted, and no company is in the middle. |
-| [AdHocRelay](https://github.com/AdHoc-Protocol/AdHocRelay) | Two computers behind NAT meet at an OpenWrt router or a Linux server. The kernel joins their TCP connections, so no relay program is necessary. |
-| [AStyle](https://github.com/AdHoc-Protocol/AStyle) | The Artistic Style formatter, with TypeScript, Go, Rust, Kotlin, Swift, Dart and Scala 3, column alignment and import sorting. |
 
 ### Converters to AdHoc protocol
 
